@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIVERSIFIED PORTFOLIO - Professional Financial Disaster</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-black text-white overflow-x-hidden">
+    <!-- Grid Background -->
+    <div class="grid-background"></div>
+
+    <!-- Toxic Wallet Button -->
+    <div class="fixed top-6 right-6 z-50">
+        <button id="walletBtn" class="toxic-wallet-btn">
+            <span class="glitch-text" data-text="CONNECT WALLET">CONNECT WALLET</span>
+        </button>
+    </div>
+
+    <!-- Fake Wallet Popup -->
+    <div id="walletPopup" class="wallet-popup hidden">
+        <div class="popup-content">
+            <div class="popup-header">
+                <span>⚠️ SYSTEM ERROR</span>
+                <button id="closePopup" class="close-btn">×</button>
+            </div>
+            <div class="popup-body">
+                <p id="popupMessage"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container mx-auto px-6 text-center">
+            <!-- Hero Image -->
+            <div class="hero-image-wrapper">
+                <img src="hero-statue.jpg" alt="Diversified Portfolio" class="hero-image">
+            </div>
+
+            <!-- Headline -->
+            <h1 class="hero-headline glitch-text" data-text="DIVERSIFIED PORTFOLIO">
+                DIVERSIFIED PORTFOLIO
+            </h1>
+
+            <!-- Sub-headline -->
+            <p class="hero-subheadline">
+                Losing money in 5 different ways. Join the most professional financial disaster of 2026.
+            </p>
+
+            <!-- Animated System Error Popup -->
+            <div id="systemErrorPopup" class="system-error-popup">
+                <div class="error-window">
+                    <div class="error-title-bar">
+                        <span>⚠️ SYSTEM ERROR</span>
+                        <button class="error-close">×</button>
+                    </div>
+                    <div class="error-content">
+                        <h2 class="error-heading">DIVERSIFIED<br>PORTFOLIO</h2>
+                        <p class="error-subtitle">LOSING MONEY IN 5 DIFFERENT WAYS</p>
+                        <div class="error-buttons">
+                            <button class="error-btn">WATCH IT BURN</button>
+                            <button class="error-btn">SELL ALL</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Button -->
+            <a href="https://pump.fun" target="_blank" class="disaster-btn">
+                <span class="btn-text">JOIN THE DISASTER</span>
+                <span class="btn-glow"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Wall of Shame Section -->
+    <section class="wall-of-shame">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title glitch-text" data-text="WALL OF SHAME">
+                WALL OF SHAME
+            </h2>
+            <p class="section-subtitle">
+                Share your biggest L and become a legend
+            </p>
+
+            <div class="upload-container">
+                <input type="file" id="lossUpload" accept="image/*" class="hidden">
+                <label for="lossUpload" class="upload-btn">
+                    📸 UPLOAD LOSS SCREENSHOT
+                </label>
+
+                <!-- Loading Bar -->
+                <div id="loadingBar" class="loading-bar hidden">
+                    <div class="loading-text">Scanning your stupidity...</div>
+                    <div class="loading-progress">
+                        <div class="loading-fill"></div>
+                    </div>
+                </div>
+
+                <!-- Meme Response -->
+                <div id="memeResponse" class="meme-response hidden">
+                    <img id="memeImage" src="" alt="Meme">
+                    <p id="memeText" class="meme-text"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sarcastic Roadmap -->
+    <section class="roadmap-section">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title glitch-text" data-text="ROADMAP TO RUIN">
+                ROADMAP TO RUIN
+            </h2>
+
+            <div class="roadmap-grid">
+                <div class="roadmap-card">
+                    <div class="roadmap-quarter">Q1 2026</div>
+                    <div class="roadmap-icon">🔥</div>
+                    <h3 class="roadmap-title">BURN EVERYTHING</h3>
+                    <p class="roadmap-desc">Set your portfolio on fire. No survivors.</p>
+                </div>
+
+                <div class="roadmap-card">
+                    <div class="roadmap-quarter">Q2 2026</div>
+                    <div class="roadmap-icon">📉</div>
+                    <h3 class="roadmap-title">LAUGH AT THE CHARTS</h3>
+                    <p class="roadmap-desc">Watch the red candles dance. Beauty in chaos.</p>
+                </div>
+
+                <div class="roadmap-card">
+                    <div class="roadmap-quarter">Q3 2026</div>
+                    <div class="roadmap-icon">🚪</div>
+                    <h3 class="roadmap-title">EXIT LIQUIDITY FOR EVERYONE</h3>
+                    <p class="roadmap-desc">You are the hero we deserve. Thank you for your service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="glitch-text" data-text="NGMI - NEVER GONNA MAKE IT">
+            NGMI - NEVER GONNA MAKE IT
+        </p>
+        <p class="footer-disclaimer">
+            This is financial advice. Trust us bro.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
