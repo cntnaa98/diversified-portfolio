@@ -33,6 +33,86 @@ const memeResponses = [
     {
         image: "https://i.imgflip.com/1g8my4.jpg", // Distracted boyfriend
         text: "You looking at every new coin"
+    },
+    {
+        image: "https://i.imgflip.com/7p1tb.jpg", // Crying Wojak
+        text: "POV: You bought the top again"
+    },
+    {
+        image: "https://i.imgflip.com/39t1o.jpg", // This is Fine
+        text: "Your portfolio is burning. Everything is fine."
+    },
+    {
+        image: "https://i.imgflip.com/26in4m.jpg", // Anakin Padme
+        text: "You sold before the pump, right?"
+    },
+    {
+        image: "https://i.imgflip.com/1bij.jpg", // Drake
+        text: "Buying high, selling low. A classic."
+    },
+    {
+        image: "https://i.imgflip.com/5c7lwq.jpg", // Coffin Dance
+        text: "RIP to your portfolio. We hardly knew ye."
+    },
+    {
+        image: "https://i.imgflip.com/2cp1.jpg", // Squidward Window
+        text: "Watching everyone else make money"
+    },
+    {
+        image: "https://i.imgflip.com/23ls.jpg", // Clown Makeup
+        text: "Your trading strategy in 4 easy steps"
+    },
+    {
+        image: "https://i.imgflip.com/4t0m5.jpg", // Always Has Been
+        text: "Wait, it was a rug pull? Always has been."
+    },
+    {
+        image: "https://i.imgflip.com/1ihzfe.jpg", // Roll Safe
+        text: "Can't lose money if you already lost it all"
+    },
+    {
+        image: "https://i.imgflip.com/3umnxp.jpg", // Trade Offer
+        text: "I receive: Your money. You receive: Life lessons."
+    },
+    {
+        image: "https://i.imgflip.com/4acd7j.jpg", // Sad Pablo Escobar
+        text: "Remembering when you had money"
+    },
+    {
+        image: "https://i.imgflip.com/3si4.jpg", // Disaster Girl
+        text: "Me watching my own portfolio burn"
+    },
+    {
+        image: "https://i.imgflip.com/1otk96.jpg", // Galaxy Brain
+        text: "Your investment strategy vs reality"
+    },
+    {
+        image: "https://i.imgflip.com/1bip.jpg", // Laughing Leo
+        text: "And then he said 'HODL to the moon'"
+    },
+    {
+        image: "https://i.imgflip.com/43a45p.jpg", // Coffin Meme
+        text: "Your liquidation was spectacular"
+    },
+    {
+        image: "https://i.imgflip.com/2hgfw.jpg", // Evil Kermit
+        text: "Leverage 100x. Do it. What could go wrong?"
+    },
+    {
+        image: "https://i.imgflip.com/3lmzyx.jpg", // Bernie Sanders
+        text: "I am once again asking you to buy the dip"
+    },
+    {
+        image: "https://i.imgflip.com/1yxkcp.jpg", // Expanding Brain
+        text: "From 'invest wisely' to 'YOLO life savings'"
+    },
+    {
+        image: "https://i.imgflip.com/1h7in3.jpg", // Two Buttons
+        text: "Sell at loss OR Hold and lose more"
+    },
+    {
+        image: "https://i.imgflip.com/265k.jpg", // Futurama Fry
+        text: "Not sure if dip or crash"
     }
 ];
 
